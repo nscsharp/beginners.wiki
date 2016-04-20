@@ -9,7 +9,10 @@ https://en.wikipedia.org/wiki/Git_(software)
 What is GitHub:
 https://en.wikipedia.org/wiki/GitHub
 
-GitHub for Windows:
+SourceTree git client:
+https://www.sourcetreeapp.com/
+
+GitHub for Windows git client:
 https://desktop.github.com/
 https://help.github.com/desktop/guides/getting-started/
 
