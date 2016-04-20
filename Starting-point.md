@@ -1,5 +1,8 @@
 Links to read:
 
+What is version control:
+https://en.wikipedia.org/wiki/Version_control
+
 What is Git:
 https://en.wikipedia.org/wiki/Git_(software)
 
