@@ -15,3 +15,6 @@ http://programmers.stackexchange.com/questions/44810/relationship-between-c-net-
 
 What is CIL:
 https://en.wikipedia.org/wiki/Common_Intermediate_Language
+
+Literature to read:
+....coming soon...
